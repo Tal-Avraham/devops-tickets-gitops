@@ -2,4 +2,4 @@
 replicaCount: 3
 store: postgres
 image:
-  tag: "2.1"                # the version that runs in the main venue
+  tag: "2.2"                # the version that runs in the main venue
